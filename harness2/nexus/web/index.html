@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="HARNESS NEXUS — Autonomous Agent Engineering & Evolution Platform">
+  <title>HARNESS NEXUS — Mission Control</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="app" class="app-root">
+    <div class="boot-screen" role="status" aria-live="polite">
+      <div class="boot-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="17"></circle>
+          <path d="M24 7v10M24 31v10M7 24h10M31 24h10"></path>
+          <circle cx="24" cy="24" r="4.5" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </div>
+      <p class="eyebrow">HARNESS NEXUS</p>
+      <p class="muted">Booting Mission Control…</p>
+      <div class="boot-bar" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+  <div id="toasts" class="toast-region" role="status" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div class="noscript-banner">HARNESS NEXUS Control Center requires JavaScript. The local API remains available at /api/v1/health.</div>
+  </noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
