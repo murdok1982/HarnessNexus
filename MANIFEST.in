@@ -1,7 +1,10 @@
-include README.md .env.example
+include README.md .env.example THIRD_PARTY_NOTICES.md
 recursive-include docs *.md
+recursive-include docs/legal *.md *.csv
 recursive-include scripts *.py *.sh
 recursive-include harness2/third_party *
+recursive-include harness2/nexus/web *
+recursive-include sbom *.json
 include dependencies/README.md dependencies/PINNED.md
 global-exclude __pycache__ *.py[cod] *.log
 
