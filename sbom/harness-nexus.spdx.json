@@ -1,0 +1,378 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "harness-nexus-0.2.0",
+  "documentNamespace": "https://harness-nexus.invalid/spdx/harness-nexus-0.2.0",
+  "creationInfo": {
+    "created": "2026-12-27T00:00:00Z",
+    "creators": [
+      "Organization: Harness Nexus Contributors",
+      "Tool: scripts/generate_sbom.py"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-harness-nexus",
+      "name": "harness-nexus",
+      "versionInfo": "0.2.0",
+      "downloadLocation": "https://github.com/google-research/harness2",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "Copyright Google LLC (Harness² upstream); Harness Nexus Contributors",
+      "description": "Harness Nexus: Autonomous Agent Engineering & Evolution Platform (additive to Harness²)",
+      "supplier": "Organization: Harness Nexus Contributors",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/harness-nexus@0.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-harness2",
+      "name": "harness2",
+      "versionInfo": "0.2.0-upstream-6868817",
+      "downloadLocation": "https://github.com/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Upstream Harness² preserved; LICENSE Apache-2.0 Google LLC.",
+      "comment": "usage=bundled-upstream; path=harness2/; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-job-bench-eval",
+      "name": "job-bench-eval",
+      "versionInfo": "pinned-fa03a17",
+      "downloadLocation": "https://github.com/Job-Bench/job-bench-eval @ fa03a17",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Derived runner overlay and compatibility patch; preserves LICENSE and PROVENANCE.md.",
+      "comment": "usage=bundled-runner-overlay; path=third_party/jb_runner/; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/Job-Bench/job-bench-eval@fa03a17"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-harvey-labs",
+      "name": "harvey-labs",
+      "versionInfo": "pinned-b58a28a",
+      "downloadLocation": "https://github.com/harveyai/harvey-labs @ b58a28a",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Derived runner overlay and compatibility patch; preserves LICENSE and PROVENANCE.md.",
+      "comment": "usage=bundled-runner-overlay; path=third_party/lab_runner/; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/harveyai/harvey-labs@b58a28a"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-opencode",
+      "name": "opencode",
+      "versionInfo": "pinned-23fb5e0",
+      "downloadLocation": "https://github.com/anomalyco/opencode @ 23fb5e0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Only compatibility patches and license are bundled; opencode runtime is installed by upstream setup, never by Nexus.",
+      "comment": "usage=bundled-patch-only; path=third_party/patches/opencode-compat.diff; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/anomalyco/opencode@23fb5e0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-workbuddy-bench",
+      "name": "workbuddy-bench",
+      "versionInfo": "pinned-b516950",
+      "downloadLocation": "https://github.com/Tencent/workbuddy-bench @ b516950",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-Tencent-WorkBuddy-Territorial-Restriction",
+      "licenseDeclared": "LicenseRef-Tencent-WorkBuddy-Territorial-Restriction",
+      "copyrightText": "Tencent (restricted; see license copy)",
+      "description": "EU territorial restriction: NOT INTENDED FOR USE WITHIN THE EUROPEAN UNION. Never bundled/enabled by Nexus defaults; opt-in requires explicit HARNESS_NEXUS_ALLOW_WORKBUDDY=1 and legal review. Original license and provenance preserved.",
+      "comment": "usage=restricted-disabled-by-default; path=third_party/wb_runner/; status=restricted",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/Tencent/workbuddy-bench@b516950"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cpython-stdlib",
+      "name": "cpython-stdlib",
+      "versionInfo": "3.12",
+      "downloadLocation": "https://www.python.org/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "PSF-2.0",
+      "licenseDeclared": "PSF-2.0",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Nexus runtime has zero third-party mandatory dependencies.",
+      "comment": "usage=runtime-stdlib; path=(system runtime); status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/cpython@3.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-pytest",
+      "name": "pytest",
+      "versionInfo": ">=8",
+      "downloadLocation": "https://pypi.org/project/pytest/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Test tooling only; not a runtime dependency.",
+      "comment": "usage=dev-test-only; path=pyproject.toml [dev]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pytest"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hypothesis",
+      "name": "hypothesis",
+      "versionInfo": ">=6",
+      "downloadLocation": "https://pypi.org/project/hypothesis/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "MPL-2.0 file-level copyleft; dev/test only, not redistributed runtime.",
+      "comment": "usage=dev-test-only; path=pyproject.toml [dev]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/hypothesis"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ruff",
+      "name": "ruff",
+      "versionInfo": ">=0.5",
+      "downloadLocation": "https://pypi.org/project/ruff/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Lint/format tooling only.",
+      "comment": "usage=dev-test-only; path=pyproject.toml [dev]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/ruff"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-openpyxl",
+      "name": "openpyxl",
+      "versionInfo": ">=3.1,<4",
+      "downloadLocation": "https://pypi.org/project/openpyxl/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Optional upstream rendering extra; never required by Nexus local mode.",
+      "comment": "usage=optional-upstream-render; path=pyproject.toml [render]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/openpyxl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-python-pptx",
+      "name": "python-pptx",
+      "versionInfo": ">=1,<2",
+      "downloadLocation": "https://pypi.org/project/python-pptx/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Optional upstream rendering extra; never required by Nexus local mode.",
+      "comment": "usage=optional-upstream-render; path=pyproject.toml [render]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/python-pptx"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-litellm",
+      "name": "litellm",
+      "versionInfo": "1.95.0",
+      "downloadLocation": "https://pypi.org/project/litellm/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Upstream bridge extra pinned by upstream; not installed or required by Nexus.",
+      "comment": "usage=optional-upstream-bridge; path=pyproject.toml [bridge]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/litellm@1.95.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fastapi",
+      "name": "fastapi",
+      "versionInfo": "0.139.2",
+      "downloadLocation": "https://pypi.org/project/fastapi/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Upstream bridge extra; Nexus uses stdlib ThreadingHTTPServer instead.",
+      "comment": "usage=optional-upstream-bridge; path=pyproject.toml [bridge]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/fastapi@0.139.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-google-auth",
+      "name": "google-auth",
+      "versionInfo": "2.56.3",
+      "downloadLocation": "https://pypi.org/project/google-auth/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "See bundled LICENSE/PROVENANCE notices",
+      "description": "Upstream bridge extra; not required by Nexus local mode.",
+      "comment": "usage=optional-upstream-bridge; path=pyproject.toml [bridge]; status=approved",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/google-auth@2.56.3"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-harness-nexus"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-harness2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-job-bench-eval"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-harvey-labs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-opencode"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-workbuddy-bench"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cpython-stdlib"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-pytest"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-hypothesis"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-ruff"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-openpyxl"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-python-pptx"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-litellm"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-fastapi"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-harness-nexus",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-google-auth"
+    }
+  ]
+}
