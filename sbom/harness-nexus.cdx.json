@@ -1,0 +1,557 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9e66b3f0-5f06-4d6c-a76e-7f0b8f1d2c11",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-27T00:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "scripts/generate_sbom.py",
+          "version": "0.2.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:pypi/harness-nexus@0.2.0",
+      "name": "harness-nexus",
+      "version": "0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/harness-nexus@0.2.0"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "pkg:github/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191",
+      "name": "harness2",
+      "version": "0.2.0-upstream-6868817",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "bundled-upstream"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://github.com/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191"
+        },
+        {
+          "name": "nexus:path",
+          "value": "harness2/"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/Job-Bench/job-bench-eval@fa03a17",
+      "name": "job-bench-eval",
+      "version": "pinned-fa03a17",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/Job-Bench/job-bench-eval@fa03a17",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "bundled-runner-overlay"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://github.com/Job-Bench/job-bench-eval @ fa03a17"
+        },
+        {
+          "name": "nexus:path",
+          "value": "third_party/jb_runner/"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/harveyai/harvey-labs@b58a28a",
+      "name": "harvey-labs",
+      "version": "pinned-b58a28a",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:github/harveyai/harvey-labs@b58a28a",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "bundled-runner-overlay"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://github.com/harveyai/harvey-labs @ b58a28a"
+        },
+        {
+          "name": "nexus:path",
+          "value": "third_party/lab_runner/"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/anomalyco/opencode@23fb5e0",
+      "name": "opencode",
+      "version": "pinned-23fb5e0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:github/anomalyco/opencode@23fb5e0",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "bundled-patch-only"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://github.com/anomalyco/opencode @ 23fb5e0"
+        },
+        {
+          "name": "nexus:path",
+          "value": "third_party/patches/opencode-compat.diff"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/Tencent/workbuddy-bench@b516950",
+      "name": "workbuddy-bench",
+      "version": "pinned-b516950",
+      "licenses": [
+        {
+          "expression": "LicenseRef-Tencent-WorkBuddy-Territorial-Restriction"
+        }
+      ],
+      "purl": "pkg:github/Tencent/workbuddy-bench@b516950",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "restricted-disabled-by-default"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "restricted"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://github.com/Tencent/workbuddy-bench @ b516950"
+        },
+        {
+          "name": "nexus:path",
+          "value": "third_party/wb_runner/"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "pkg:generic/cpython@3.12",
+      "name": "cpython-stdlib",
+      "version": "3.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:generic/cpython@3.12",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "runtime-stdlib"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://www.python.org/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "(system runtime)"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest",
+      "name": "pytest",
+      "version": ">=8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/pytest",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "dev-test-only"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/pytest/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [dev]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/hypothesis",
+      "name": "hypothesis",
+      "version": ">=6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/hypothesis",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "dev-test-only"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/hypothesis/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [dev]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ruff",
+      "name": "ruff",
+      "version": ">=0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/ruff",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "dev-test-only"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/ruff/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [dev]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openpyxl",
+      "name": "openpyxl",
+      "version": ">=3.1,<4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/openpyxl",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "optional-upstream-render"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/openpyxl/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [render]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-pptx",
+      "name": "python-pptx",
+      "version": ">=1,<2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/python-pptx",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "optional-upstream-render"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/python-pptx/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [render]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/litellm@1.95.0",
+      "name": "litellm",
+      "version": "1.95.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/litellm@1.95.0",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "optional-upstream-bridge"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/litellm/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [bridge]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.139.2",
+      "name": "fastapi",
+      "version": "0.139.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/fastapi@0.139.2",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "optional-upstream-bridge"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/fastapi/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [bridge]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-auth@2.56.3",
+      "name": "google-auth",
+      "version": "2.56.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/google-auth@2.56.3",
+      "properties": [
+        {
+          "name": "nexus:usage",
+          "value": "optional-upstream-bridge"
+        },
+        {
+          "name": "nexus:license_status",
+          "value": "approved"
+        },
+        {
+          "name": "nexus:origin",
+          "value": "https://pypi.org/project/google-auth/"
+        },
+        {
+          "name": "nexus:path",
+          "value": "pyproject.toml [bridge]"
+        },
+        {
+          "name": "nexus:restricted",
+          "value": "false"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/harness-nexus@0.2.0",
+      "dependsOn": [
+        "pkg:github/google-research/harness2@6868817518876de8fd170c6a8354daca273b6191",
+        "pkg:github/Job-Bench/job-bench-eval@fa03a17",
+        "pkg:github/harveyai/harvey-labs@b58a28a",
+        "pkg:github/anomalyco/opencode@23fb5e0",
+        "pkg:github/Tencent/workbuddy-bench@b516950",
+        "pkg:generic/cpython@3.12",
+        "pkg:pypi/pytest",
+        "pkg:pypi/hypothesis",
+        "pkg:pypi/ruff",
+        "pkg:pypi/openpyxl",
+        "pkg:pypi/python-pptx",
+        "pkg:pypi/litellm@1.95.0",
+        "pkg:pypi/fastapi@0.139.2",
+        "pkg:pypi/google-auth@2.56.3"
+      ]
+    }
+  ]
+}
