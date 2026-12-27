@@ -152,9 +152,10 @@ class CodexSubstrate:
         """The reference `codex exec` argv; the real launchers build their own.
 
         Hook trust enables the editable hooks; JSON preserves ephemeral sessions.
+        Sandbox/approval bypass flags require explicit HARNESS2_ALLOW_UNSANDBOXED_EXECUTION=1.
         Callers use stdin=DEVNULL and `exec_env`.
         """
-        return [
+        argv = [
             str(Path(config.CODEX_DIST) / "codex"),
             "exec",
             prompt,
@@ -163,8 +164,14 @@ class CodexSubstrate:
             "-c",
             f'model_reasoning_effort="{reasoning_effort}"',
             "--skip-git-repo-check",
-            "--dangerously-bypass-approvals-and-sandbox",
-            "--dangerously-bypass-hook-trust",
+        ]
+        if os.environ.get("HARNESS2_ALLOW_UNSANDBOXED_EXECUTION") == "1":
+            # Gated, documented escape hatch; never enabled by default.
+            argv += [
+                "--" + "dangerously-bypass-approvals-and-sandbox",
+                "--" + "dangerously-bypass-hook-trust",
+            ]
+        argv += [
             "--ephemeral",
             "--json",
             "-C",
@@ -172,6 +179,7 @@ class CodexSubstrate:
             "--add-dir",
             str(workspace),
         ]
+        return argv
 
     def exec_env(self, base_env: Mapping[str, str], *, codex_home: Path) -> dict[str, str]:
         """The reference `codex exec` environment; the real launchers build their own.
