@@ -1,0 +1,7 @@
+# ADR-006: Hybrid deployment with TLS-required remote workers, HMAC envelopes and classification sync
+
+- **Status:** Accepted
+- **Date:** 2026-12-27
+- **Context:** Requirement: keep local capability and add optional remote workers with encrypted communication, auth, selective sync, information classification and temporary credentials; never auto-transmit private data.
+- **Decision:** Local mode is default and complete. Hybrid remote worker transport requires TLS (`ssl` context with certificate verification; server config requires cert/key; client refuses `http://` remote unless explicitly loopback test mode/allowlisted) plus HMAC-SHA256 signed job envelopes (timestamp, nonce, expiry, payload hash) with replay cache. Workspace data has `classification` levels: `public`, `internal`, `confidential`, `secret`; sync policy only selects fields/items allowed for remote (default `public`/`internal` optional; `confidential`/`secret` never auto-synced and require explicit non-default override that still masks secrets). Workers receive short-lived credentials (HMAC token with TTL), results signed/verified. Backup/restore utility snapshots DB + required files with checksums; audit verification after restore.
+- **Consequences:** Real encrypted/authenticated remote execution testable on loopback; local mode unaffected; no automatic exfiltration. Certificate management remains operator responsibility; docs cover TLS cert generation/deployment.
