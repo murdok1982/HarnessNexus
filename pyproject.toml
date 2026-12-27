@@ -3,9 +3,9 @@ requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "harness2"
-version = "0.1.0"
-description = "Harness²: Recursive Agent Harnessing for an Open World"
+name = "harness-nexus"
+version = "0.2.0"
+description = "Harness Nexus: Autonomous Agent Engineering & Evolution Platform built on Harness² (upstream Google Harness² preserved)"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12,<3.14"
@@ -15,13 +15,15 @@ classifiers = [
     "Operating System :: POSIX",
 ]
 authors = [
-    { name = "Google LLC" },
+    { name = "Google LLC (Harness² upstream)" },
+    { name = "Harness Nexus Contributors" },
 ]
 dependencies = []
 
 [project.optional-dependencies]
 render = ["openpyxl>=3.1,<4", "python-pptx>=1,<2"]
 bridge = ["litellm[proxy]==1.95.0", "fastapi==0.139.2", "google-auth==2.56.3"]
+dev = ["pytest>=8", "hypothesis>=6", "ruff>=0.5"]
 
 [project.scripts]
 harness2 = "harness2.cli.run_sweep:main"
@@ -31,9 +33,14 @@ harness2-setup = "harness2.cli.setup:main"
 harness2-check = "harness2.cli.check:main"
 harness2-demo = "harness2.cli.demo:main"
 harness2-bridge = "harness2.cli.bridge:main"
+harness-nexus = "harness2.nexus.cli:main"
+harness-nexus-serve = "harness2.nexus.cli:serve_main"
 
 [tool.setuptools.packages.find]
 include = ["harness2*"]
+
+[tool.setuptools.package-data]
+"harness2.nexus" = ["web/*.html", "web/*.css", "web/*.svg", "web/js/*.js", "web/js/views/*.js"]
 
 [tool.ruff]
 target-version = "py312"
