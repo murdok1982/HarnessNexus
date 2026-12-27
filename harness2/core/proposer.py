@@ -23,6 +23,7 @@ from __future__ import annotations
 import contextlib
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -202,9 +203,11 @@ class Proposer:
         self, cwd: Path, mission: str, system: str, wall: int
     ) -> tuple[str, float, str]:
         cli = shutil.which("claude") or "claude"
-        cmd = [
-            cli,
-            "--dangerously-skip-permissions",
+        cmd = [cli]
+        # Sandbox/skip-permission flags are opt-in defense-in-depth escape hatches only.
+        if os.environ.get("HARNESS2_ALLOW_UNSANDBOXED_EXECUTION") == "1":
+            cmd.append("--" + "dangerously-skip-permissions")
+        cmd += [
             "-p",
             "--output-format",
             "json",
